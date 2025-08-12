@@ -1,0 +1,42 @@
+body {
+  background-color: white; /* Fondo blanco para claridad y limpieza */
+  color: #333333; /* Texto principal en gris oscuro para buena lectura */
+  font-family: 'Helvetica', 'Arial', sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* Enlaces */
+a {
+  color: #87CEEB; /* Azul cielo para links, transmite calma */
+  text-decoration: none;
+  transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+a:hover {
+  color: #FFA07A; /* Salmón claro en hover para calidez y cercanía */
+  text-decoration: underline;
+}
+
+/* Mejora para botones generales */
+button {
+  background-color: #98FB98; /* Verde menta: armónico y sereno */
+  color: #333;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  background-color: #87CEEB;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Contenedor principal para margen adecuado debajo del navbar fijo */
+main {
+  margin-top: 80px;
+  padding: 1rem;
+}
