@@ -27,21 +27,9 @@ const Home = () => {
 
       <div
         style={{
+          color: "white",
           textAlign: "center",
-          backgroundColor: "#6495ED",
-          padding: "20px",
-          marginTop: "20px",
-        }}
-      >
-        <h2>Novedades en Psicología</h2>
-      </div>
-
-      <Novedades />
-
-      <div
-        style={{
-          textAlign: "center",
-          backgroundColor: "#6495ED",
+          backgroundColor: "#7abfa2",
           padding: "20px",
           marginTop: "20px",
         }}
@@ -52,6 +40,22 @@ const Home = () => {
       <section id="equipo">
         <Equipo />
       </section>
+
+
+      <div
+        style={{
+          color: "white",
+          textAlign: "center",
+          backgroundColor: "#7abfa2",
+          padding: "20px",
+          marginTop: "20px",
+        }}
+      >
+        <h2>Novedades en Psicología</h2>
+      </div>
+
+      <Novedades />
+
     </>
   );
 };

@@ -14,7 +14,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: rgba(100, 149, 237, 0.5); /* Azul acero semitransparente */
+  background-color: #7abfa25b; /* Azul acero semitransparente */
   z-index: 1;
 }
 
@@ -26,7 +26,7 @@
 /* Para los títulos dentro del jumbotron */
 .home-jumbotron h1 {
   font-weight: 700;
-  color: #6495ED; /* Azul acero para reforzar el branding */
+  color: #7abfa2; /* Azul acero para reforzar el branding */
 }
 
 /* Para los textos principales */
